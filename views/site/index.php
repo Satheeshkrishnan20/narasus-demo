@@ -299,8 +299,8 @@ use yii\helpers\Html;
     </div>
 
     <div class="container-lg">
-        <div class="first-order-banner mt-5">
-            <div>
+        <div class="first-order-banner row mt-5">
+            <div class='col'>
                 <?= Html::img('@web/web/images/banner/subscription-2.png', ['class' => 'w-100']) ?>
             </div>
         </div>
@@ -547,10 +547,10 @@ use yii\helpers\Html;
                 <div>
                     <?= Html::img('@web/web/images/banner/app-banner.png', ['class' => 'w-100']) ?>
                 </div>
-                <div>
-                    <a href="" class="btn btn-dark">
+                <div class='app-download-banner-btn '>
+                    <a href="" class="btn btn-dark mb-2">
                         <?= Html::img('@web/web/images/banner/googleplay.png', ['class' => 'w-100']) ?>
-                    </a>
+                    </a> <br>
                     <a href="" class="btn btn-dark">
                         <?= Html::img('@web/web/images/banner/apple.png', ['class' => 'w-100']) ?>
                     </a>
@@ -564,6 +564,34 @@ use yii\helpers\Html;
             </div>
 
         </div>
+    </div>
+<!-- valuable partner -->
+    <div class="partner text-center my-5">
+        <h1>Valuable Partner</h1>
+    </div>
+
+    <div class="valuable-partner-container">
+        
+<div class="container-lg">
+    <div class="d-flex flex-nowrap justify-content-evenly align-items-center">
+        <div class="p-2">
+            <?= Html::img('@web/web/images/partner/partner1.png', ['class' => 'img-fluid']) ?>
+        </div>
+        <div class="p-2">
+            <?= Html::img('@web/web/images/partner/partner2.png', ['class' => 'img-fluid']) ?>
+        </div>
+        <div class="p-2">
+            <?= Html::img('@web/web/images/partner/partner3.png', ['class' => 'img-fluid']) ?>
+        </div>
+        <div class="p-2">
+            <?= Html::img('@web/web/images/partner/partner4.png', ['class' => 'img-fluid']) ?>
+        </div>
+        <div class="p-2">
+            <?= Html::img('@web/web/images/partner/partner5.png', ['class' => 'img-fluid']) ?>
+        </div>
+    </div>
+</div>
+ 
     </div>
 
 
@@ -591,13 +619,16 @@ use yii\helpers\Html;
     nav:true,
     responsive:{
         0:{
-            items:1
+            items:1,
+             
         },
         600:{
-            items:2
+            items:2,
+            
         },
         1000:{
-            items:3
+            items:3,
+            
         }
     }
 })

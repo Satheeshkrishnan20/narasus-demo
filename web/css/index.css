@@ -290,7 +290,7 @@
 }
 .app-download-banner {
     width: 562px;
-    height: 185px;
+    height: 185px !important; 
 }
 
 .bottom-gift-card {
@@ -376,4 +376,29 @@
 
 .product-details-container{
     border-radius: 0px 0px 12px 12px;
+}
+/* card end */
+.app-download-banner{
+    position: relative;
+}
+.app-download-banner-btn{
+    position: absolute;
+    right: 10%;
+    top: 20%;
+   
+
+}
+
+.bottom-banner img{
+    border-radius: 12px;
+}
+
+.valuable-partner-container{
+    background-color: var(--violet-medium-light);
+    padding: 10px 0px;
+}
+
+.partner h1{
+    color: var(--violet-dark);
+    font-weight: 600;
 }
